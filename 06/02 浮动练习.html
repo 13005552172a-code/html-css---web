@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      li {
+        list-style: none;
+      }
+      .box-max {
+        margin: 50px auto;
+        width: 1226px;
+        /* height: 628px; */
+        background-color: pink;
+        /* overflow: hidden; */
+      }
+      .box-left {
+        float: left;
+        width: 234px;
+        height: 628px;
+        background-color: aquamarine;
+      }
+      .box-right {
+        float: right;
+        width: 978px;
+        height: 628px;
+        background-color: blue;
+      }
+      .box-right ul li {
+        margin-bottom: 14px;
+        margin-right: 14px;
+        float: left;
+        width: 234px;
+        height: 300px;
+        background-color: orange;
+      }
+      .box-right ul li:nth-child(4n) {
+        margin-right: 0;
+      }
+      .box-max .both {
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box-max">
+      <div class="box-left"></div>
+      <div class="box-right">
+        <ul>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="both"></div>
+    </div>
+  </body>
+</html>

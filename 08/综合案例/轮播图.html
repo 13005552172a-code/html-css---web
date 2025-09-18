@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./iconfont/iconfont.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      li {
+        list-style: none;
+      }
+      .banner {
+        position: relative;
+        width: 564px;
+        height: 315px;
+        background-color: pink;
+        margin: 100px auto;
+        border-radius: 10px;
+        overflow: hidden; /* 超出隐藏 */
+      }
+      .banner ul {
+        display: flex;
+      }
+      .banner ul li a img {
+        width: 564px;
+        border-radius: 10px;
+        vertical-align: middle; /* 清除间隔 */
+      }
+      .banner .prev,
+      .banner .next {
+        display: none;
+        position: absolute;
+        width: 20px;
+        height: 30px;
+        background-color: rgba(0, 0, 0, 0.3);
+        top: 50%;
+        transform: translateY(-50%);
+        text-decoration: none;
+        color: aliceblue;
+        line-height: 30px;
+      }
+      .banner .prev {
+        left: 0;
+        border-radius: 0px 15px 15px 0px;
+      }
+      .banner .next {
+        right: 0;
+        border-radius: 15px 0px 0px 15px;
+        text-align: center;
+      }
+      .banner:hover .prev,
+      .banner:hover .next {
+        display: block;
+      }
+
+      .banner ol {
+        position: absolute;
+        display: flex;
+        background-color: rgba(255, 255, 255, 0.3);
+        left: 50%;
+        transform: translateX(-50%);
+        height: 13px;
+        border-radius: 10px;
+        bottom: 20px;
+        cursor: pointer;
+      }
+      .banner ol li {
+        width: 8px;
+        height: 8px;
+        background-color: #fff;
+        border-radius: 10px;
+        margin: 3px;
+      }
+      .banner ol .a {
+        background-color: tomato;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <ul>
+        <li>
+          <a href=""><img src="./images/banner1.jpg" alt="" /></a>
+        </li>
+        <li>
+          <a href=""><img src="./images/banner2.jpg" alt="" /></a>
+        </li>
+        <li>
+          <a href=""><img src="./images/banner3.jpg" alt="" /></a>
+        </li>
+      </ul>
+      <a href="" class="prev">
+        <i class="iconfont icon-zuoce"></i>
+      </a>
+      <a href="" class="next">
+        <div class="iconfont icon-youce"></div>
+      </a>
+      <ol>
+        <li></li>
+        <li class="a"></li>
+        <li></li>
+      </ol>
+    </div>
+  </body>
+</html>

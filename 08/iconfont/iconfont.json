@@ -1,0 +1,30 @@
+{
+  "id": "5003024",
+  "name": "1",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "44780528",
+      "name": "empty",
+      "font_class": "empty",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "44780529",
+      "name": "computer",
+      "font_class": "computer",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "44780530",
+      "name": "folder",
+      "font_class": "folder",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    }
+  ]
+}
